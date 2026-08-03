@@ -1,12 +1,10 @@
 .hero {
   background-color: #2e2f42;
   padding: 72px 0px;
-background-image:
+  background-image:
     linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-    image-set(
-      url("../images/hero-bg_mob@1x.jpg") 1x,
-      url("../images/hero-bg_mob@2x.jpg") 2x
-    );
+    url('../images/hero-bg_mob@1x.jpg') 1x;
+
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -14,44 +12,54 @@ background-image:
   margin: 0 auto;
 }
 
+@media (min-resolution: 2x) {
+  .hero {
+    background-image:
+      linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+      url('../images/hero-bg_mob@2x.jpg');
+  }
+}
 
 @media only screen and (min-width: 768px) {
   .hero {
     padding-block: 112px;
     background-image:
-    linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-    image-set(
-      url("../images/hero-bg_tab@1x.jpg") 1x,
-      url("../images/hero-bg_tab@2x.jpg") 2x
-    );
-  }
+      linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+      url('../images/hero-bg_tab@1x.jpg');
 
+    @media (min-resolution: 2x) {
+      background-image:
+        linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+        url('../images/hero/hero-bg_tab@2x.jpg');
+    }
+  }
 }
 
-@media only screen and (min-width: 1168px) {
+@media only screen and (min-width: 1158px) {
   .hero {
     padding-block: 188px;
     background-image:
-    linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-    image-set(
-      url("../images/hero-bg_des@1x.jpg") 1x,
-      url("../images/hero-bg_des@2x.jpg") 2x
-    );
+      linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+      url('../images/hero/hero-bg_des@1x.jpg');
+
+    @media (min-resolution: 2x) {
+      background-image:
+        linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+        url('../images/hero/hero-bg_des@2x.jpg');
+    }
   }
-  
 }
 
 .hero-title {
-
   font-weight: 700;
-font-size: 36px;
-line-height: 1.11;
-letter-spacing: 0.02em;
-text-align: center;
-color: #fff;
-max-width: 216px;
-margin: 0 auto;
-margin-bottom: 72px;
+  font-size: 36px;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #fff;
+  max-width: 216px;
+  margin: 0 auto;
+  margin-bottom: 72px;
 }
 
 @media only screen and (min-width: 768px) {
@@ -63,7 +71,7 @@ margin-bottom: 72px;
   }
 }
 
-@media only screen and (min-width: 1168px) {
+@media only screen and (min-width: 1158px) {
   .hero-title {
     margin-bottom: 48px;
     font-size: 56px;
@@ -72,7 +80,7 @@ margin-bottom: 72px;
 }
 
 .hero-button {
-  font-family: "Roboto", sans-serif;
+  font-family: 'Roboto', sans-serif;
   cursor: pointer;
   font-weight: 500;
   font-size: 16px;
@@ -89,7 +97,6 @@ margin-bottom: 72px;
   margin: 0 auto;
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
-
 
 .hero-button:hover,
 .hero-button:focus {

@@ -20,6 +20,9 @@
   .header-nav {
     display: none;
   }
+  .header-contacts {
+    display: none;
+  }
 }
 
 @media only screen and (min-width: 768px) {
@@ -27,21 +30,23 @@
     margin-left: 120px;
     margin-right: auto;
   }
-}
-@media only screen and (min-width: 1168px) {
-  .header-nav {
-    margin-left: 76px;
+
+  .header-nav-list {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: row;
+    gap: 40px;
+  }
+
+  .header-contacts {
+    display: flex;
+    align-items: center;
   }
 }
 
-@media only screen and (min-width: 768px) {
-  .header-nav-list {
-  display: flex;
-align-items: flex-start;
-justify-content: flex-start;
-flex-direction: row;
-gap: 40px;
-  }
+.header-contacts-link {
+  transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .header-nav-link {
@@ -65,7 +70,7 @@ gap: 40px;
 }
 
 .header-nav-link.current::after {
-  content: "";
+  content: '';
   position: absolute;
   left: 0;
   bottom: -1px;
@@ -82,34 +87,38 @@ gap: 40px;
 }
 
 @media only screen and (min-width: 768px) {
-  .header-contacts  {
-   display: flex;
-  align-items: center;
-  }
-}
-
-@media only screen and (min-width: 768px) {
   .header-contacts-list {
-  display: flex;
-align-items: flex-start;
-justify-content: center;
-flex-direction: column;
-gap: 12px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
   }
 }
+@media only screen and (min-width: 1158px) {
+  .header-nav {
+    margin-left: 76px;
+  }
 
-@media only screen and (min-width: 1168px) {
+  .header-contacts {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: row;
+    gap: 40px;
+  }
+
   .header-contacts-list {
- display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: row;
-  gap: 40px;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
   }
-}
 
-.header-contacts-link {
-  transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  .header-contacts-link {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+  }
 }
 
 /* Menu btn */
