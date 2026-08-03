@@ -3,58 +3,55 @@
   padding-block: 96px;
 }
 
-@media only screen and (min-width: 1168px) {
+@media only screen and (min-width: 1158px) {
   .footer {
     padding-block: 100px;
   }
-  
 }
 
 .footer-container {
   display: flex;
-align-items: center;
-justify-content: flex-start;
-flex-direction: column;
-gap: 72px;
-
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 72px;
 }
 
 @media only screen and (min-width: 768px) {
   .footer-container {
     padding: 0px 108px;
-flex-wrap: wrap;
-align-items: flex-start;
-flex-direction: row;
-gap: 72px 24px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    flex-direction: row;
+    gap: 72px 24px;
   }
 }
 
-@media only screen and (min-width: 1168px) {
+@media only screen and (min-width: 1158px) {
   .footer-container {
     padding: 0px 15px;
     display: flex;
     align-items: baseline;
+    gap: 0;
   }
-  
 }
 
 .footer-content {
   max-width: 288px;
   display: flex;
-align-items: center;
-justify-content: flex-start;
-flex-direction: column;
-gap: 16px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 16px;
 }
 
 @media only screen and (min-width: 768px) {
   .footer-content {
-align-items: flex-start;
+    align-items: flex-start;
   }
-
 }
 
-@media only screen and (min-width: 1168px) {
+@media only screen and (min-width: 1158px) {
   .footer-content {
     max-width: 264px;
     margin-right: 120px;
@@ -75,7 +72,7 @@ align-items: flex-start;
 }
 
 .media-text {
-  font-family: "Roboto", sans-serif;
+  font-family: 'Roboto', sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
@@ -99,7 +96,6 @@ align-items: flex-start;
   left: 0;
 }
 
-
 .footer-link {
   display: flex;
   align-items: center;
@@ -122,30 +118,27 @@ align-items: flex-start;
 }
 
 .email-contact {
-display: flex;
-align-items: center;
-justify-content: flex-start;
-flex-direction: column;
-gap: 16px;
-max-width: 288px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 288px;
 }
 
 @media only screen and (min-width: 768px) {
   .email-contact {
     align-items: flex-start;
   }
-  
 }
 
-@media only screen and (min-width: 1168px) {
+@media only screen and (min-width: 1158px) {
   .email-contact {
-  margin-left: auto;
-  max-width: 453px;
-  height: 80px;
+    margin-left: auto;
+    max-width: 453px;
+    height: 80px;
   }
 }
-
-
 
 .email-title {
   font-weight: 500;
@@ -156,17 +149,17 @@ max-width: 288px;
 }
 
 .email-form {
- display: flex;
-align-items: center;
-justify-content: flex-start;
-flex-direction: column;
-gap: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 16px;
 }
 
 @media only screen and (min-width: 768px) {
   .email-form {
-flex-direction: row;
-gap: 24px;
+    flex-direction: row;
+    gap: 24px;
   }
 }
 
@@ -177,7 +170,7 @@ gap: 24px;
   color: #f4f4fd;
   border: 1px solid #fff;
   border-radius: 4px;
-  width: 264px;
+  width: 100%;
   height: 40px;
   background-color: transparent;
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);

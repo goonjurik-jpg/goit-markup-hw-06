@@ -3,7 +3,7 @@
   padding: 72px 0px;
   background-image:
     linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-    url('../images/hero-bg_mob@1x.jpg') 1x;
+    url('../images/hero-bg_mob@1x.jpg');
 
   background-repeat: no-repeat;
   background-size: cover;
@@ -30,7 +30,7 @@
     @media (min-resolution: 2x) {
       background-image:
         linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-        url('../images/hero/hero-bg_tab@2x.jpg');
+        url('../images/hero-bg_tab@2x.jpg');
     }
   }
 }
@@ -40,12 +40,12 @@
     padding-block: 188px;
     background-image:
       linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-      url('../images/hero/hero-bg_des@1x.jpg');
+      url('../images/hero-bg_des@1x.jpg');
 
     @media (min-resolution: 2x) {
       background-image:
         linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-        url('../images/hero/hero-bg_des@2x.jpg');
+        url('../images/hero-bg_des@2x.jpg');
     }
   }
 }
