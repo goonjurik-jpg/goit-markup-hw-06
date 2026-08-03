@@ -96,7 +96,8 @@
   color: #2e2f42;
 }
 
-.mobile-menu-link.curent {
+.mobile-menu-link.curent,
+.mobile-menu-contacts-link.curent {
   color: #404bbf;
 }
 
